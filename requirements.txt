@@ -1,0 +1,34 @@
+# --- API ---
+fastapi==0.115.2
+uvicorn==0.30.6
+python-multipart==0.0.12
+requests==2.32.3
+
+# --- Paddle core ---
+paddlepaddle==2.6.1
+
+# --- Numeric / Imaging (pin ให้เข้ากันได้) ---
+numpy==1.26.4
+opencv-python==4.6.0.66
+opencv-contrib-python==4.6.0.66
+Pillow==11.0.0
+scikit-image==0.25.2
+imgaug==0.4.0
+shapely==2.1.2
+pyclipper==1.3.0.post6
+tqdm==4.67.1
+pyyaml==6.0.2
+
+# --- Utils ที่ PaddleOCR ใช้ (ยกเว้น PDF) ---
+attrdict==2.0.1
+beautifulsoup4==4.13.5
+cython==3.1.4
+fire==0.7.1
+fonttools==4.60.0
+lmdb==1.7.3
+lxml==6.0.2
+openpyxl==3.1.5
+premailer==3.10.0
+python-docx==1.2.0
+rapidfuzz==3.14.1
+visualdl==2.5.3
